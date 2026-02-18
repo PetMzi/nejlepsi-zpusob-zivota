@@ -3,33 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moje Osobní Stránka</title>
+    <title>Můj Vibe</title>
     <style>
         body {
+            margin: 0;
+            height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            height: 100vh;
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
-            color: #333;
+            background: #0a0a0a; /* Černočerné pozadí */
+            color: white;
+            font-family: 'Arial Black', sans-serif;
+            overflow: hidden;
         }
+
         h1 {
-            font-size: 4rem;
-            margin-bottom: 0;
-            color: #2d3436;
+            font-size: 5rem;
+            text-transform: uppercase;
+            margin: 0;
+            color: #fff;
+            text-shadow: 0 0 10px #00d2ff, 0 0 20px #00d2ff, 0 0 40px #00d2ff;
+            animation: puls 2s infinite alternate;
         }
+
         p {
             font-size: 1.5rem;
-            color: #636e72;
-            font-style: italic;
+            font-family: 'Courier New', monospace;
+            color: #00d2ff;
+            margin-top: 20px;
+            letter-spacing: 2px;
+        }
+
+        @keyframes puls {
+            from { transform: scale(1); opacity: 0.8; }
+            to { transform: scale(1.05); opacity: 1; }
         }
     </style>
 </head>
 <body>
     <h1>Hello World</h1>
-    <p>Nejlepší způsob života žijeme podle sebe.</p>
+    <p>> NEJLEPŠÍ ZPŮSOB ŽIVOTA ŽIJEME PODLE SEBE _</p>
 </body>
 </html>
